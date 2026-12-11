@@ -64,6 +64,8 @@ I'd long been frustrated with most icon libraries: inconsistent sizing, unbalanc
 | **Website** | Browse / search / copy / download online | https://qingicon.com |
 | **React component** `qingicon-react` | One `Qi{Name}` component per icon, with Tree-shaking, TypeScript, and Optical | [npm](https://www.npmjs.com/package/qingicon-react) |
 | **Vue component** `qingicon-vue` | Same, as Vue 3 components | [npm](https://www.npmjs.com/package/qingicon-vue) |
+| **Svelte component** `qingicon-svelte` | Same, as Svelte 5 components (ships `.svelte` source) | [npm](https://www.npmjs.com/package/qingicon-svelte) |
+| **Solid component** `qingicon-solid` | Same, as SolidJS components (ships `.jsx` source) | [npm](https://www.npmjs.com/package/qingicon-solid) |
 | **MCP Server** `qingicon-mcp` | Search or look up matching icons in natural language from AI coding tools (Cursor, Claude Code, Codex, VS Code Copilot, etc.), generating paste-ready React / Vue component code or inline HTML SVG | [npm](https://www.npmjs.com/package/qingicon-mcp) |
 | **Figma plugin** | Bring the icon library into Figma | https://www.figma.com/community/plugin/1686396239772536401 |
 

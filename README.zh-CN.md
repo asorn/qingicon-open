@@ -64,6 +64,8 @@ QingIcon 是一套**规范化、中性风格**的 UI 图标库，免费且开源
 | **官网** | 在线浏览 / 搜索 / 复制 / 下载 | https://qingicon.com |
 | **React 组件** `qingicon-react` | 每图标一个 `Qi{Name}` 组件，Tree-shaking、TypeScript、Optical | [npm](https://www.npmjs.com/package/qingicon-react) |
 | **Vue 组件** `qingicon-vue` | 同上，Vue 3 组件 | [npm](https://www.npmjs.com/package/qingicon-vue) |
+| **Svelte 组件** `qingicon-svelte` | 同上，Svelte 5 组件（发布 `.svelte` 源码，不预编译） | [npm](https://www.npmjs.com/package/qingicon-svelte) |
+| **Solid 组件** `qingicon-solid` | 同上，SolidJS 组件（发布 `.jsx` 源码，不预编译） | [npm](https://www.npmjs.com/package/qingicon-solid) |
 | **MCP Server** `qingicon-mcp` | 在 AI 编码工具（Cursor、Claude Code、Codex、VS Code Copilot 等）中通过自然语言直接搜索或查找匹配的图标，生成可粘贴的 React / Vue 组件代码，或纯 HTML 内联 SVG | [npm](https://www.npmjs.com/package/qingicon-mcp) |
 | **Figma 插件** | 把图标库搬进 Figma | https://www.figma.com/community/plugin/1686396239772536401 |
 
